@@ -1,0 +1,60 @@
+name: ganjimind
+description: Personal Finance Tracking App — AI-powered, SMS-aware, offline-first.
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── State Management ──────────────────────────────────────────────────────
+  flutter_riverpod: ^3.3.1
+
+  # ── Local Database (Hive Community Edition — drop-in for unmaintained hive)
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+
+  # ── Firebase (SDK v4 — all packages must match major version) ────────────
+  firebase_core: ^4.7.0
+  cloud_firestore: ^6.3.0
+  firebase_auth: ^6.4.0
+
+  # ── SMS ───────────────────────────────────────────────────────────────────
+  flutter_sms_inbox: ^1.0.4
+  sms_advanced: ^1.0.0
+
+  # ── Permissions ──────────────────────────────────────────────────────────
+  permission_handler: ^12.0.1
+
+  # ── AI / HTTP ────────────────────────────────────────────────────────────
+  http: ^1.2.2
+
+  # ── UI ────────────────────────────────────────────────────────────────────
+  fl_chart: ^1.2.0
+  intl: ^0.20.2
+  uuid: ^4.4.2
+  flutter_animate: ^4.5.0
+  google_fonts: ^8.0.2
+
+  # ── Notifications ─────────────────────────────────────────────────────────
+  flutter_local_notifications: ^21.0.0
+
+  # ── Utils ─────────────────────────────────────────────────────────────────
+  equatable: ^2.0.5
+  logger: ^2.4.0
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  hive_ce_generator: ^1.11.1
+  build_runner: ^2.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
